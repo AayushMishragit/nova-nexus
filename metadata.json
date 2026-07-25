@@ -1,0 +1,8 @@
+{
+  "name": "Nova Nexus Portfolio System",
+  "description": "An immersive, cinematic AI-powered portfolio system and operating environment for Aayush Mishra, powered by Google Gemini and styled in cyber-noir minimal aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
